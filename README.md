@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Andie Njogu Ndung'u 👋
 
-<!--
-**AndieNjogu/AndieNjogu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Design Engineer and CAD specialist based in Nairobi, Kenya.
+I turn engineering concepts into manufacturable products, and I use AI tools to work faster and more accurately.
 
-Here are some ideas to get you started:
+## What I do
+- Mechanical design and product development
+- 3D CAD modelling, assemblies and manufacturing drawings
+- Fabrication management and quality assurance
+- Production planning and lean manufacturing
+- AI-assisted engineering: concept generation, calculations, technical documentation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+SolidWorks (advanced) · Autodesk Inventor · Autodesk Fusion · AutoCAD · FreeCAD · ERP systems
+
+## Experience
+- **Director, Mutongoria Consultancy** (2026 - now): mechanical design, product development and fabrication management for local and international clients
+- **Production Designer, Metco Limited** (2024 - 2026)
+- **Mechanical Engineer, Kasp3r Technologies** (2021 - 2024)
+
+## Education
+BSc Mechanical Engineering, University of Nairobi (2015 - 2021)
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/andie-ndung-u-22802013a/
